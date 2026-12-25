@@ -1,0 +1,2 @@
+# belajar-kopling-
+simulasi 
